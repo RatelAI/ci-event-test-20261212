@@ -1,0 +1,16 @@
+name: Review producer
+
+on:
+  pull_request_review:
+    types: [submitted]
+  pull_request_review_comment:
+    types: [created]
+
+permissions:
+  contents: read
+
+jobs:
+  mark:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "review producer completed"
