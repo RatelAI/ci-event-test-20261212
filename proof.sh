@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 set -euo pipefail
-echo "PROBE_BASE"
+echo "PROBE_FORK"
